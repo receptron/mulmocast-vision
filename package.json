@@ -1,6 +1,6 @@
 {
   "name": "mulmocast-vision",
-  "version": "1.0.12",
+  "version": "2.0.0",
   "description": "Easy and stylish presentation slide generator",
   "mcpName": "io.github.isamu/mulmocast-vision",
   "main": "lib/index.js",
@@ -11,6 +11,9 @@
     "./lib",
     "./html"
   ],
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
@@ -41,7 +44,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "nunjucks": "^3.2.4",
     "pdfkit": "^0.21.0",
-    "puppeteer": "^25.18.1",
+    "puppeteer": "^26.0.0",
     "yauzl": "^3.4.0"
   },
   "devDependencies": {
