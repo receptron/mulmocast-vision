@@ -70,7 +70,7 @@ jobs:
         Write-Host "OK: ffmpeg is not installed on the system"
     - run: yarn install --frozen-lockfile
     - name: Install Puppeteer browser
-      run: npx puppeteer browsers install chrome
+      run: yarn run puppeteer browsers install chrome
     - run: yarn run format
     - run: yarn run lint
     - run: yarn run build
