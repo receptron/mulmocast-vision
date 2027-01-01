@@ -12,7 +12,7 @@ Presentation slide generator for MulmoCast. Generates stylish HTML/image slides 
 yarn build      # Compile TypeScript (tsc)
 yarn lint       # Run ESLint on src/ and tests/
 yarn format     # Format with Prettier
-yarn test       # Run tests (node:test with ts-node)
+yarn test       # Run tests (node:test with tsx)
 ```
 
 ## Architecture
